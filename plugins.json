@@ -45,4 +45,27 @@
     "fileSize": 20412,
     "fileHash": "sha256:c439488579b8216e5c2c19446047a6aac3084faee3e1b21349d04f06b1d39bf3"
   }
+  {
+    "name": "4khdhub",
+    "internalName": "4khdhubProvider",
+    "description": "4khdhubCloudStream",
+    "version": 1,
+    "apiVersion": 1,
+    "status": 1,
+    "language": "en",
+    "tvTypes": [
+      "Movie",
+      "Others",
+      "music",
+      "TvSeries"
+    ],
+    "url": "https://raw.githubusercontent.com/darshan-ship-it-5/Loki-cloudstream-extension/refs/heads/main/4khdhub.cs3",
+    "repositoryUrl": "https://github.com/darshan-ship-it-5/Loki-cloudstream-extension",
+    "iconUrl": "https://www.google.com/s2/favicons?domain=qobuz.com&sz=256",
+    "authors": [
+      "Darshan"
+    ],
+    "fileSize": 11742,
+    "fileHash": "sha256:45975dfa12eb7dba4374578c207b4cfe1440a964f6b601ea68c5292414eaf1a3"
+  }
 ]
